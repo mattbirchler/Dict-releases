@@ -6,6 +6,26 @@
         <description>Updates for Dict</description>
         <language>en</language>
         <item>
+            <title>Dict 1.0.4</title>
+            <pubDate>Sat, 28 Nov 2026 23:00:15 GMT</pubDate>
+            <sparkle:version>21</sparkle:version>
+            <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[
+<h3>Dict 1.0.4</h3>
+<h3>Pause your music while you dictate</h3>
+<p>There&#x27;s a new switch in Settings, under Microphone, called &quot;Pause music while dictating&quot;. Turn it on and Dict pauses whatever&#x27;s playing when you start talking, then picks it right back up when you&#x27;re done.</p>
+<p>A few things I wanted to get right here:</p>
+<ul><li>If nothing was playing, Dict doesn&#x27;t touch anything, so a dictation will never start music that wasn&#x27;t already going.</li><li>If you&#x27;re on a call, Dict leaves it alone. Dictating in the middle of a Zoom or FaceTime call won&#x27;t kick off a song afterwards.</li><li>It&#x27;s off by default, so nothing changes unless you turn it on.</li></ul>
+<p>This works with anything that responds to your Mac&#x27;s play/pause key, which is most things, but if you find an app that doesn&#x27;t play nice, let me know.</p>
+<h3>A fancier hands-free animation</h3>
+<p>This one&#x27;s just for fun. When the pill grows into the hands-free panel, a light now sweeps across the top edge and the transcript area fills with dots that fade out as your words come in.</p>
+<p>I also fixed a little thing that was bugging me: the &quot;finish&quot; and &quot;cancel&quot; hint used to float outside the panel for a split second while it grew. It stays put now.</p>
+            ]]></description>
+            <enclosure url="https://github.com/mattbirchler/Dict-releases/releases/download/v1.0.4-21/Dict-1.0.4-21.zip" type="application/octet-stream" sparkle:edSignature="FkgQnHwXokrk3RwLAWWGbvV0UObyx3vHBbMDaPOrgNy8vpt12Ei4lT+sjW04bAQ+ILw/gvufXitXj8Cw7xwWCw==" length="27694502"/>
+        </item>
+        <item>
             <title>Dict 1.0.3</title>
             <pubDate>Fri, 27 Nov 2026 14:34:53 GMT</pubDate>
             <sparkle:version>20</sparkle:version>
