@@ -6,6 +6,26 @@
         <description>Updates for Dict</description>
         <language>en</language>
         <item>
+            <title>Dict 1.0.6</title>
+            <pubDate>Thu, 03 Dec 2026 15:35:28 GMT</pubDate>
+            <sparkle:version>23</sparkle:version>
+            <sparkle:shortVersionString>1.0.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[
+<h3>Dict 1.0.6</h3>
+<h3>Switch microphones from the menu bar</h3>
+<p>You used to have to open Settings to change which microphone Dict listens to. Now there&#x27;s a Microphone menu right in the menu bar, so switching is two clicks away.</p>
+<p>It has the same choices as Settings: Automatic, System default, and every microphone plugged into your Mac. Pick one and it sticks, and the two places always agree with each other.</p>
+<h3>See which microphone you&#x27;re actually getting</h3>
+<p>&quot;Automatic&quot; and &quot;System default&quot; are handy, but they never told you which microphone they meant. Now they do. In the menu bar and in Settings, each one shows the name of the microphone it would use right now.</p>
+<p>So if your AirPods are connected, you&#x27;ll see that Automatic is using your MacBook&#x27;s microphone while System default is using the AirPods. If you like what you see, leave it alone. If you want one microphone no matter what, pick it by name and it&#x27;s locked in.</p>
+<h3>Bluetooth headphones keep their sound quality</h3>
+<p>Someone wrote in to say that with Dict running, their Bluetooth headphones could drop to that tinny phone-call quality even when they weren&#x27;t dictating. Dict now only touches your microphone while you&#x27;re actually dictating, so the rest of the time your music should sound the way it&#x27;s supposed to.</p>
+            ]]></description>
+            <enclosure url="https://github.com/mattbirchler/Dict-releases/releases/download/v1.0.6-23/Dict-1.0.6-23.zip" type="application/octet-stream" sparkle:edSignature="tG49zDNXV/DofbKbbyzQu91gqDEYgQky0tWrwoBIU3CPY+cSRaFpkiCXzpz0i4+5Co9GclKJ7eYl3INqnTjKCQ==" length="27708445"/>
+        </item>
+        <item>
             <title>Dict 1.0.4</title>
             <pubDate>Sat, 28 Nov 2026 23:00:15 GMT</pubDate>
             <sparkle:version>21</sparkle:version>
