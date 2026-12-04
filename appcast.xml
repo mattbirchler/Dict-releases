@@ -6,6 +6,22 @@
         <description>Updates for Dict</description>
         <language>en</language>
         <item>
+            <title>Dict 1.0.7</title>
+            <pubDate>Fri, 04 Dec 2026 20:46:03 GMT</pubDate>
+            <sparkle:version>24</sparkle:version>
+            <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[
+<h3>Dict 1.0.7</h3>
+<h3>Check for Updates actually shows up</h3>
+<p>Picking Check for Updates from the menu bar used to open the update window behind every other window on your Mac, so it looked like nothing happened. Now Dict comes to the front first and the window shows up where you can see it.</p>
+<h3>A shortcut to your Mac&#x27;s sound settings</h3>
+<p>If your microphone isn&#x27;t behaving, the fix is often in your Mac&#x27;s Sound settings (input levels, or which microphone is the system default). The Microphone menu in the menu bar now ends with Mac Sound Settings…, which takes you straight to the Input tab.</p>
+            ]]></description>
+            <enclosure url="https://github.com/mattbirchler/Dict-releases/releases/download/v1.0.7-24/Dict-1.0.7-24.zip" type="application/octet-stream" sparkle:edSignature="fDkoWw0V5zsJ1BJR1RIgzohcGKt4P2D1vLTniEGyClNvTWIxVK0G6kYokMi4vLlbSjHuzC/OIzkzM202gTR7Aw==" length="27709101"/>
+        </item>
+        <item>
             <title>Dict 1.0.6</title>
             <pubDate>Thu, 03 Dec 2026 15:35:28 GMT</pubDate>
             <sparkle:version>23</sparkle:version>
