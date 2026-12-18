@@ -6,26 +6,6 @@
         <description>Updates for Dict</description>
         <language>en</language>
         <item>
-            <title>Dict 1.1</title>
-            <pubDate>Fri, 18 Dec 2026 14:12:59 GMT</pubDate>
-            <sparkle:version>25</sparkle:version>
-            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[
-<h3>Dict 1.1</h3>
-<h3>Switch apps without losing your words</h3>
-<p>If you start dictating in Notes and move to Mail before Dict finishes, Dict waits. Switch back to the original field and cursor within a minute and your words go into Notes automatically. If Dict can’t identify the field, choose <strong>Insert Pending Dictation</strong> from the Dict menu. You can also copy or discard the text.</p>
-<ul><li>During a slow cleanup, choose <strong>Use Original Transcript</strong> from the Dict menu to skip the wait. This cannot recall a transcript already sent to OpenRouter.</li><li>Protect insertion is on by default. Turn it off in Settings under Insertion if you prefer to follow the current cursor.</li><li>Some apps only share which window is active. If Dict sends a paste but can’t confirm the result, the panel says “Paste sent.” If live typing was interrupted, check for words already in the field before copying the full text.</li><li>Recovery holds one result in memory until you use it, discard it, lock your Mac, start another recording or wait a minute. Your History setting still controls saved transcripts.</li></ul>
-<h3>Choose where cleanup happens</h3>
-<p>Saving a new OpenRouter key keeps cleanup on this Mac until you select OpenRouter. If you already use cloud cleanup, your current choice stays in place. Only the transcript goes to your model for cleanup. Names and terms Dict reads from the document now stay on your Mac.</p>
-<h3>Try your shortcut</h3>
-<p>Open <strong>What’s New in Dict</strong> from the menu bar and choose <strong>Try Dictation</strong>. Practice runs on your Mac and stays out of History and dictation stats. Compare the same sample in Verbatim, Clean and Polished.</p>
-<p>On new installations, Verbatim keeps fillers and repeats during hands-free dictation and cloud cleanup too. If you’re upgrading, Dict keeps the previous behavior. You can change it in Settings under Dictation style.</p>
-            ]]></description>
-            <enclosure url="https://github.com/mattbirchler/Dict-releases/releases/download/v1.1-25/Dict-1.1-25.zip" type="application/octet-stream" sparkle:edSignature="tX8I3x+ubKnxVktMe1SLvg3ZcsHLyJWg7Prtl0rwv+KEnNe7Sk2mLKvONM7d4zQdfOY8ABY+OgEX5uDoWtLACQ==" length="27831303"/>
-        </item>
-        <item>
             <title>Dict 1.0.7</title>
             <pubDate>Fri, 04 Dec 2026 20:46:03 GMT</pubDate>
             <sparkle:version>24</sparkle:version>
