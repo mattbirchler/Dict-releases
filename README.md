@@ -6,7 +6,7 @@
 
 <p align="center">
   Private dictation for the Mac. Hold a key, talk, let go.<br>
-  Everything runs on your Mac. Nothing you say leaves it.
+  Speech recognition runs on your Mac. Cloud cleanup is optional.
 </p>
 
 <p align="center">
@@ -29,14 +29,15 @@ The speech recognition runs on your Mac, using either Apple's built-in engine or
 
 ## Why you might want it
 
-- **Private by construction.** Audio, transcripts and history never leave your Mac. The only network requests Dict makes are checking for updates and, if you ask for it, downloading the Parakeet model. Details in [PRIVACY.md](PRIVACY.md).
+- **Local by default.** Audio, history and terms read from your document stay on your Mac. Optional cloud cleanup sends the transcript to your chosen model through OpenRouter. [Read about privacy](PRIVACY.md).
+- **Automatic insertion when you return.** Switch apps while Dict finishes and it waits up to a minute for the original field and cursor. If Dict can’t identify the field, use the Dict menu to recover your words. Turn off Protect insertion in Settings to follow the current cursor.
 - **Accurate.** Apple's engine is ready the moment you install. Parakeet is a one-time 500 MB download that is noticeably better on names, technical terms and long sentences, and Dict switches over by itself when the download finishes.
 - **Your key, your way.** Use Right Command, Right Option, Right Control or Fn, or record any combination you like. Choose press-and-hold or press-to-toggle.
 - **Hands-free when you need it.** Tap Space while holding the key and Dict keeps listening until you press Command to finish. The panel grows to show the words as they arrive.
-- **Three dictation styles.** Verbatim keeps every word. Clean drops the ums, uhs and repeated words, and keeps only your corrected version when you change your mind mid-sentence. Polished adds small grammar fixes. Clean and Polished use Apple Intelligence on your Mac, so nothing leaves it.
+- **Three dictation styles.** Verbatim keeps every word. Clean drops the ums, uhs and repeated words, and keeps only your corrected version when you change your mind mid-sentence. Polished adds small grammar fixes. Try each style during setup.
 - **Knows what you're typing into.** Dict reads the field you are dictating into and spells names, acronyms and identifiers the way they already appear there. In editors and terminals it formats code terms properly. Both can be turned off.
 - **Word replacements.** Teach Dict the words it keeps getting wrong.
-- **History and stats.** Every dictation is kept on your Mac, with a limit you choose, and the top of the list shows words dictated, time saved and your day streak.
+- **History and stats.** You choose how many dictations to keep on your Mac, including none, and the top of the list shows words dictated, time saved and your day streak.
 - **Looks the part.** A small panel with a live spectrum in five color schemes: Ember, Phosphor, Glacier, Ultraviolet and Graphite.
 
 <p align="center">
@@ -93,11 +94,11 @@ The menu bar icon follows the microphone while you talk, so you can see Dict is 
 | Strengths | Instant start, shows words as you speak | Better accuracy on names, jargon and long dictations; punctuates on its own |
 | Languages | English (US) | 25 European languages |
 
-Switch between them in Settings. Punctuation, capitalization and the Clean and Polished styles use the on-device Apple Intelligence model when it is available, and never change the words you said. Without Apple Intelligence, Clean and Polished fall back to a narrow rule-based pass that only removes filler sounds.
+Switch engines in Settings. Dict uses Apple Intelligence for local cleanup when available. You can also choose cloud cleanup with your own OpenRouter key.
 
-## Privacy, in one paragraph
+## Privacy
 
-Audio, transcripts, history, settings and the text Dict reads from your screen stay on your Mac. Dict makes two kinds of network request and nothing else: downloading the Parakeet model when you choose that engine, and checking GitHub for updates. Your license key is checked on your Mac, not online. There are no accounts, no analytics and no crash reporting. [PRIVACY.md](PRIVACY.md) has the full statement.
+Dict checks licenses locally. It connects to GitHub for updates and downloads the Parakeet model if you choose that engine. You can turn off anonymous usage counts independently of cloud cleanup. [PRIVACY.md](PRIVACY.md) explains what each setting shares.
 
 ## Found a problem?
 

@@ -16,14 +16,18 @@ on cloud cleanup with your own OpenRouter key (described below).
   (`~/Library/Application Support/Dict/History.store`) so you can copy
   them again. You choose how many to keep (or none) in History.
 - **Settings and word replacements.** Stored in Dict's preferences file.
-- **The field you dictate into.** When formatting runs, Dict reads the text
-  already in the focused field (through the Accessibility permission) and
-  hands the on-device formatter the names and terms it finds there, so they
-  are spelled the way your document spells them. The text is used for that
-  one dictation and never stored. It's never sent anywhere either, except
-  that with cloud cleanup on, the names and terms Dict found go to
-  OpenRouter along with the transcript. Turn this off in Settings > General
-  if you prefer.
+- **The field you dictate into.** Dict uses Accessibility to check the
+  destination and cursor and to adjust spacing and capitalization. With
+  screen context on, Dict can also use names and terms from the field to
+  improve spelling. In Dict 1.1, those terms stay on your Mac. Earlier
+  versions could include them with cloud cleanup requests.
+- **Paused dictations.** When you switch fields, Protect insertion can hold
+  a transcript and the original field’s identity in memory so Dict can
+  paste when you return. Even with History off, Dict can keep one result
+  for recovery until you use it, discard it, lock your Mac, start the next
+  recording or a minute passes. Your History setting controls saved copies.
+- **Practice.** The shortcut exercise during setup runs locally. Practice
+  transcripts stay out of cloud cleanup, History and dictation statistics.
 
 ## The only network connections
 
@@ -39,17 +43,15 @@ on cloud cleanup with your own OpenRouter key (described below).
    nothing else. Sparkle's optional system-profile reporting is off.
 3. **Anonymous usage data.** Unless you turn it off, Dict sends usage
    counts to PostHog (`us.i.posthog.com`), described below.
-4. **Cloud cleanup, only if you add a key.** This is off until you paste
-   your own OpenRouter API key into Settings > General > Cloud cleanup.
-   Then, for each dictation that gets formatted, Dict sends the transcript
-   text, the formatting instructions, and any names and terms read from the
-   field you're dictating into to `openrouter.ai`, which passes them to the
-   model you chose (Claude Haiku 5.5 by default). Your audio is never sent.
-   Dict also asks `openrouter.ai` for your key's total spend when you click
-   Check in Settings. The key is stored in your Mac's Keychain and sent only
-   to OpenRouter. What OpenRouter and the model provider do with requests
-   is covered by their own policies. Remove the key, or turn the toggle
-   off, and these requests stop.
+4. **Optional cloud cleanup.** In Dict 1.1, saving a new OpenRouter key
+   leaves cleanup on your Mac until you select OpenRouter. Upgrading keeps
+   your existing choice. With cloud cleanup enabled, Dict sends the
+   transcript and formatting instructions to `openrouter.ai` for processing
+   by the model you choose. Your audio stays on your Mac. Selecting local
+   cleanup stops future cloud cleanup requests. Clicking Check in Settings
+   asks OpenRouter for your key’s usage. The key is stored in your Mac’s
+   Keychain and sent only to OpenRouter. OpenRouter and the model provider
+   handle requests under their own policies.
 
 ## Anonymous usage data
 
