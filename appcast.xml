@@ -6,6 +6,28 @@
         <description>Updates for Dict</description>
         <language>en</language>
         <item>
+            <title>Dict 1.2</title>
+            <pubDate>Fri, 18 Dec 2026 21:56:45 GMT</pubDate>
+            <sparkle:version>26</sparkle:version>
+            <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[
+<h3>Dict 1.2</h3>
+<h3>Choose your microphones in order</h3>
+<p>Add your favorite mic first, then a backup. Dict uses the first available one each time you dictate, and a mic you unplug keeps its place for next time. Set it up in Settings under Microphone.</p>
+<p>Preferred order and Automatic also skip your MacBook’s built-in mic when the lid is closed. If none of your favorites are available, Dict falls back to Automatic.</p>
+<h3>Protect insertion is now optional</h3>
+<p>Dict 1.1 added Protect insertion, which waits for you to return to the original field if you switch apps before Dict finishes. It works well most of the time, but not reliably enough to be on for everyone, so it’s now off by default. If you had it on, this update turns it off and Dict inserts at your current cursor like it did before.</p>
+<p>You can turn it back on in Settings under Insertion. It’s also better in this update:</p>
+<ul><li>Dict tries again when an app is too busy to answer, instead of treating that as a moved cursor.</li><li>Dict handles terminal redraws in Rex.</li><li>In Zed, switch back with ⌘Tab to insert. If Dict can’t verify the destination, check the cursor and press ⌃⇧V when prompted.</li></ul>
+<h3>In case you missed 1.1</h3>
+<p>Dict 1.1 was only available for a short time, so here’s what it added:</p>
+<ul><li>If a paste is paused, choose <strong>Insert Pending Dictation</strong> from the Dict menu. You can also copy or discard the text. Dict holds one result in memory for a minute.</li><li>During a slow cleanup, choose <strong>Use Original Transcript</strong> from the Dict menu to skip the wait.</li><li>Saving a new OpenRouter key keeps cleanup on this Mac until you select OpenRouter. Names and terms Dict reads from the document now stay on your Mac.</li><li>Open <strong>What’s New in Dict</strong> from the menu bar and choose <strong>Try Dictation</strong> to practice. Practice runs on your Mac and stays out of History and dictation stats.</li></ul>
+            ]]></description>
+            <enclosure url="https://github.com/mattbirchler/Dict-releases/releases/download/v1.2-26/Dict-1.2-26.zip" type="application/octet-stream" sparkle:edSignature="LKb8rpa9L50731Z+rd14C2B0O3JG0jixBLiuiu1kTt+E1TjNd06QUjAQl6xDlmts9ytrPj/Npudgg13UdvKQDw==" length="27931430"/>
+        </item>
+        <item>
             <title>Dict 1.0.7</title>
             <pubDate>Fri, 04 Dec 2026 20:46:03 GMT</pubDate>
             <sparkle:version>24</sparkle:version>
